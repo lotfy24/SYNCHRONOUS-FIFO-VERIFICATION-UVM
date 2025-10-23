@@ -1,0 +1,157 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /FIFO_TOP/DUT
+=== Design Unit: work.FIFO
+=================================================================================
+
+Assertion Coverage:
+    Assertions                      18        18         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/FIFO_TOP/DUT/Empty_Flag_Assertion
+                     FIFO.sv(79)                        0          1
+/FIFO_TOP/DUT/Full_Flag_Assertion
+                     FIFO.sv(85)                        0          1
+/FIFO_TOP/DUT/Almost_Full_Condition
+                     FIFO.sv(91)                        0          1
+/FIFO_TOP/DUT/Almost_Empty_Condition
+                     FIFO.sv(97)                        0          1
+/FIFO_TOP/DUT/Write_Acknowledge
+                     FIFO.sv(104)                       0          1
+/FIFO_TOP/DUT/Overflow_Detection
+                     FIFO.sv(112)                       0          1
+/FIFO_TOP/DUT/Underflow_Detection
+                     FIFO.sv(120)                       0          1
+/FIFO_TOP/DUT/write_high_read_full_low
+                     FIFO.sv(133)                       0          1
+/FIFO_TOP/DUT/read_high_write_empty_low
+                     FIFO.sv(146)                       0          1
+/FIFO_TOP/DUT/read__write_full_high
+                     FIFO.sv(158)                       0          1
+/FIFO_TOP/DUT/read__write_empty_high
+                     FIFO.sv(170)                       0          1
+/FIFO_TOP/DUT/normal_operation
+                     FIFO.sv(183)                       0          1
+/FIFO_TOP/DUT/wr_ptr_wrap
+                     FIFO.sv(190)                       0          1
+/FIFO_TOP/DUT/rd_ptr_wrap
+                     FIFO.sv(197)                       0          1
+/FIFO_TOP/DUT/counter_wrap
+                     FIFO.sv(203)                       0          1
+/FIFO_TOP/DUT/wr_ptr_threshold
+                     FIFO.sv(210)                       0          1
+/FIFO_TOP/DUT/rd_ptr_threshold
+                     FIFO.sv(216)                       0          1
+/FIFO_TOP/DUT/counter_threshold
+                     FIFO.sv(222)                       0          1
+
+=================================================================================
+=== Instance: /FIFO_TOP
+=== Design Unit: work.FIFO_TOP
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       7         7         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/FIFO_TOP/reset_wr_ptr
+                     FIFO_Top.sv(26)                    0          1
+/FIFO_TOP/reset_rd_ptr
+                     FIFO_Top.sv(27)                    0          1
+/FIFO_TOP/reset_count
+                     FIFO_Top.sv(28)                    0          1
+/FIFO_TOP/reset_full FIFO_Top.sv(29)                    0          1
+/FIFO_TOP/reset_empty
+                     FIFO_Top.sv(30)                    0          1
+/FIFO_TOP/reset_almostfull
+                     FIFO_Top.sv(31)                    0          1
+/FIFO_TOP/reset_almostempty
+                     FIFO_Top.sv(32)                    0          1
+
+=================================================================================
+=== Instance: /FIFO_sequence_pkg
+=== Design Unit: work.FIFO_sequence_pkg
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       3         3         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/FIFO_sequence_pkg/FIFO_write_only_sequence/body/#ublk#38615015#44/immed__48
+                     FIFO_sequence.sv(48)               0          1
+/FIFO_sequence_pkg/FIFO_read_only_sequence/body/#ublk#38615015#69/immed__73
+                     FIFO_sequence.sv(73)               0          1
+/FIFO_sequence_pkg/FIFO_write_read_sequence/body/#ublk#38615015#94/immed__97
+                     FIFO_sequence.sv(97)               0          1
+
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/FIFO_TOP/reset_wr_ptr
+                     FIFO_Top.sv(26)                    0          1
+/FIFO_TOP/reset_rd_ptr
+                     FIFO_Top.sv(27)                    0          1
+/FIFO_TOP/reset_count
+                     FIFO_Top.sv(28)                    0          1
+/FIFO_TOP/reset_full FIFO_Top.sv(29)                    0          1
+/FIFO_TOP/reset_empty
+                     FIFO_Top.sv(30)                    0          1
+/FIFO_TOP/reset_almostfull
+                     FIFO_Top.sv(31)                    0          1
+/FIFO_TOP/reset_almostempty
+                     FIFO_Top.sv(32)                    0          1
+/FIFO_TOP/DUT/Empty_Flag_Assertion
+                     FIFO.sv(79)                        0          1
+/FIFO_TOP/DUT/Full_Flag_Assertion
+                     FIFO.sv(85)                        0          1
+/FIFO_TOP/DUT/Almost_Full_Condition
+                     FIFO.sv(91)                        0          1
+/FIFO_TOP/DUT/Almost_Empty_Condition
+                     FIFO.sv(97)                        0          1
+/FIFO_TOP/DUT/Write_Acknowledge
+                     FIFO.sv(104)                       0          1
+/FIFO_TOP/DUT/Overflow_Detection
+                     FIFO.sv(112)                       0          1
+/FIFO_TOP/DUT/Underflow_Detection
+                     FIFO.sv(120)                       0          1
+/FIFO_TOP/DUT/write_high_read_full_low
+                     FIFO.sv(133)                       0          1
+/FIFO_TOP/DUT/read_high_write_empty_low
+                     FIFO.sv(146)                       0          1
+/FIFO_TOP/DUT/read__write_full_high
+                     FIFO.sv(158)                       0          1
+/FIFO_TOP/DUT/read__write_empty_high
+                     FIFO.sv(170)                       0          1
+/FIFO_TOP/DUT/normal_operation
+                     FIFO.sv(183)                       0          1
+/FIFO_TOP/DUT/wr_ptr_wrap
+                     FIFO.sv(190)                       0          1
+/FIFO_TOP/DUT/rd_ptr_wrap
+                     FIFO.sv(197)                       0          1
+/FIFO_TOP/DUT/counter_wrap
+                     FIFO.sv(203)                       0          1
+/FIFO_TOP/DUT/wr_ptr_threshold
+                     FIFO.sv(210)                       0          1
+/FIFO_TOP/DUT/rd_ptr_threshold
+                     FIFO.sv(216)                       0          1
+/FIFO_TOP/DUT/counter_threshold
+                     FIFO.sv(222)                       0          1
+/FIFO_sequence_pkg/FIFO_write_only_sequence/body/#ublk#38615015#44/immed__48
+                     FIFO_sequence.sv(48)               0          1
+/FIFO_sequence_pkg/FIFO_read_only_sequence/body/#ublk#38615015#69/immed__73
+                     FIFO_sequence.sv(73)               0          1
+/FIFO_sequence_pkg/FIFO_write_read_sequence/body/#ublk#38615015#94/immed__97
+                     FIFO_sequence.sv(97)               0          1
+
+Total Coverage By Instance (filtered view): 100.00%
+
